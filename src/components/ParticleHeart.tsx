@@ -364,7 +364,7 @@ function CrackLines({
         ? 0
         : Math.min(shatterElapsed / SHATTER_DURATION, 1);
 
-    pathData.forEach((path, index) => {
+    pathData.forEach((_, index) => {
       const revealTime = revealTimes.current[index];
       const { glow, core } = geometries[index];
 
@@ -462,7 +462,7 @@ function CrackLines({
 
   return (
     <group renderOrder={10}>
-      {pathData.map((path, index) => (
+      {pathData.map((_, index) => (
         <group
           key={index}
           ref={(element) => {
